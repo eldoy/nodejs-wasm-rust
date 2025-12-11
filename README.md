@@ -8,47 +8,41 @@ This project runs CPU-intensive work in a Rust module compiled to WebAssembly an
 Use your preferred method. Any recent version with `worker_threads` and ESM support works.
 
 #### Install Rust (via rustup)
+
 ```
-
-curl [https://sh.rustup.rs](https://sh.rustup.rs) -sSf | sh
-
+curl https://sh.rustup.rs -sSf | sh
 ```
 
 Activate the environment:
+
 ```
-
 source $HOME/.cargo/env
-
 ```
 
 #### Add the WASM compilation target
+
 ```
-
 rustup target add wasm32-unknown-unknown
-
 ```
 
 #### Install wasm-pack
+
 ```
-
 cargo install wasm-pack
-
 ```
 
 ### Build the Rust → WASM module
 
 From the project root:
+
 ```
-
 wasm-pack build --target nodejs --out-dir pkg
-
 ```
 
 This generates:
+
 ```
-
 pkg/ <module>.js <module>_bg.wasm
-
 ```
 
 The Node.js target loads the WASM file directly without the browser `fetch()` path.
@@ -64,9 +58,7 @@ The project contains:
 Run:
 
 ```
-
 node test.mjs
-
 ```
 
 Expected behavior:
