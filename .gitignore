@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Rust
+target/
+Cargo.lock
+
+# WASM build artifacts
+pkg/
+*.wasm
+
+# OS
+.DS_Store
+Thumbs.db
